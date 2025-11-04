@@ -1,0 +1,4 @@
+Hasil Evaluasi Model SVM + HOG (LOOCV)
+Akurasi: 0.956
+Presisi: 0.956
+F1-Score: 0.956
